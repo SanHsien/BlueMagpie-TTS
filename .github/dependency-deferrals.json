@@ -1,0 +1,29 @@
+{
+  "$comment": "每月依賴檢查用：已經看過、但這次不升的上游宣告。deferredLatest 記下當時審視的版本，PyPI 一超過它就自動恢復提醒。",
+  "deferrals": {
+    "mlx": {
+      "deferredLatest": "0.33.0",
+      "reviewed": "2026-12-29",
+      "revisit": "2027-01-29",
+      "reason": "Optional Apple-Silicon backend only; this fork is maintained on Windows 11."
+    },
+    "numpy": {
+      "deferredLatest": "2.6.0",
+      "reviewed": "2026-12-29",
+      "revisit": "2027-01-29",
+      "reason": "Upstream pyproject.toml pins numpy>=1.26,<2.4; keep upstream cap until full model inference is tested on numpy 2.6."
+    },
+    "torch": {
+      "deferredLatest": "2.16.0",
+      "reviewed": "2026-12-29",
+      "revisit": "2027-01-29",
+      "reason": "Upstream pyproject.toml declares torch>=2.1; Windows RTX 3060 inference verification against torch 2.16 has not been run yet."
+    },
+    "transformers": {
+      "deferredLatest": "5.27.1",
+      "reviewed": "2026-12-29",
+      "revisit": "2027-01-29",
+      "reason": "Upstream pyproject.toml declares transformers>=4.44; major bump to 5.x has not been verified against BlueMagpie-TTS."
+    }
+  }
+}

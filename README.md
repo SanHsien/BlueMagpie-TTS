@@ -2,6 +2,8 @@
 
 # BlueMagpie-TTS
 
+> **Fork 資訊**：本 repo fork 自 [`OpenFormosa/BlueMagpie-TTS`](https://github.com/OpenFormosa/BlueMagpie-TTS)（程式碼與 V1 模型權重為 Apache-2.0；**Hugging Face 內附語者向量 `checkpoints/*.pt` 僅限研究用途、不得商用**，詳見 [`NOTICE.md`](NOTICE.md) 與 [`FORK.md`](FORK.md)）。
+
 BlueMagpie-TTS 是給台灣華語與中英夾雜句子用的開源文字轉語音模型，輸出 48 kHz 語音。在同一份內部測試集上，它的字元錯誤率是 7.44%，參考基準系統是 11.45%。
 
 <p align="center">

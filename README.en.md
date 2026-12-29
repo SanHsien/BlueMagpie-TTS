@@ -2,6 +2,8 @@
 
 # BlueMagpie-TTS
 
+> **Fork notice**: Forked from [`OpenFormosa/BlueMagpie-TTS`](https://github.com/OpenFormosa/BlueMagpie-TTS) (source code & V1 model weights under Apache-2.0; **bundled Hugging Face speaker vectors `checkpoints/*.pt` are research-use only / non-commercial** — see [`NOTICE`](NOTICE) and [`FORK.md`](FORK.md)).
+
 BlueMagpie-TTS is an open text-to-speech model for Taiwan Mandarin and Mandarin–English code-switching, with 48 kHz output. On the same internal test set, its character error rate is 7.44%, versus 11.45% for a reference baseline.
 
 <p align="center">

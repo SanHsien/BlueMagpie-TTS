@@ -39,3 +39,7 @@ _tts_smoke.py
 .idea/
 .vscode/
 *.pkl
+
+# Fork maintenance
+upstream-review-report.md
+dependency-freshness-report.md

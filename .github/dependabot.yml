@@ -1,0 +1,36 @@
+version: 2
+updates:
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+      day: "monday"
+      time: "07:00"
+      timezone: "Asia/Taipei"
+    open-pull-requests-limit: 5
+    labels: ["dependencies", "github-actions"]
+    groups:
+      github-actions:
+        patterns: ["*"]
+
+  - package-ecosystem: "pip"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+      day: "monday"
+      time: "07:00"
+      timezone: "Asia/Taipei"
+    open-pull-requests-limit: 5
+    labels: ["dependencies", "pip"]
+    groups:
+      python-deps:
+        patterns: ["*"]
+    ignore:
+      - dependency-name: "mlx"
+        versions: [">=0.21.0"]
+      - dependency-name: "numpy"
+        versions: [">=2.4.0"]
+      - dependency-name: "torch"
+        versions: [">=2.2.0"]
+      - dependency-name: "transformers"
+        versions: [">=5.0.0"]

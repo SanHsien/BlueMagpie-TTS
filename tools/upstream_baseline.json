@@ -1,0 +1,9 @@
+{
+  "repo": "https://github.com/OpenFormosa/BlueMagpie-TTS.git",
+  "branch": "main",
+  "reviewed_through": "1aef3579454af9bea0323a35f68a916684012759",
+  "reviewed_date": "2026-12-29",
+  "reviewed_pr_through": 14,
+  "reviewed_issue_through": 10,
+  "decision_log": "docs/DECISIONS.md"
+}
