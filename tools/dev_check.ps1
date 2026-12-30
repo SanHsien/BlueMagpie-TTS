@@ -17,6 +17,7 @@ function Invoke-Step {
 
 Invoke-Step 'Compile check' { python -m compileall -q src scripts tools tests_fork }
 Invoke-Step 'Maintenance links' { python tools/check_links.py }
+Invoke-Step 'Divergence registry' { python tools/check_divergence.py }
 Invoke-Step 'Fork contract tests' { python -m unittest discover -s tests_fork -v }
 
 Write-Host 'DEV CHECK PASSED' -ForegroundColor Green

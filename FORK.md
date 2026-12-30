@@ -13,6 +13,6 @@
 | --- | --- | --- |
 | `README.md` / `README.en.md` | 微調 | 頂部新增 fork 資訊與 `checkpoints/*.pt` 僅限研究用途提醒 |
 | `.gitignore` | 微調 | 附加兩份維護報告檔忽略規則 |
-| `AGENTS.md`、`FORK.md`、`NOTICE.md`、`ROADMAP.md`、`CONTRIBUTING.md`、`SECURITY.md`、`REVIEW.md`、`docs/`、`tools/`、`tests_fork/`、`.cursor/`、`.github/` | 新增 | 艦隊標準維護骨架與 Windows CI |
+| `AGENTS.md`、`FORK.md`、`NOTICE.md`、`ROADMAP.md`、`CONTRIBUTING.md`、`SECURITY.md`、`REVIEW.md`、`CODE_OF_CONDUCT.md`、`.gitattributes`、`.editorconfig`、`docs/`、`tools/`、`tests_fork/`、`.cursor/`、`.github/`（含 `ISSUE_TEMPLATE/config.yml` 與 `pull_request_template.md`） | 新增 | 艦隊標準維護骨架、分岔登記檢查與 Windows CI |
 
 `src/`、`tests/`、`pyproject.toml`、`NOTICE` 與 `LICENSE` 均未改動。
